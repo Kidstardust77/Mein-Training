@@ -66,7 +66,7 @@ export default function App() {
     <div style={{
       minHeight: "100vh",
       background: "linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%)",
-      fontFamily: "'Georgia', 'Times New Roman', serif",
+      fontFamily: "'Avenir', 'Arial', sans-serif",
       padding: "24px 16px",
       color: "#fff"
     }}>
@@ -75,7 +75,7 @@ export default function App() {
         <h1 style={{ margin: 0, fontSize: 32, fontWeight: "bold", letterSpacing: -1 }}>
           Fit in den Tag <span style={{ fontSize: 28 }}>☀️</span>
         </h1>
-        <div style={{ fontSize: 13, color: "#7799bb", marginTop: 6 }}>20–30 Min · Kein Equipment · 3 abwechselnde Tage</div>
+        <div style={{ fontSize: 14, color: "#7799bb", marginTop: 6 }}>20–30 Min · Kein Equipment · 3 abwechselnde Tage</div>
       </div>
 
       <div style={{ display: "flex", gap: 10, justifyContent: "center", marginBottom: 24 }}>
@@ -114,7 +114,7 @@ export default function App() {
           </div>
           <div style={{ textAlign: "right" }}>
             <div style={{ fontSize: 28, fontWeight: "bold" }}>{doneCount}/{workout.exercises.length}</div>
-            <div style={{ fontSize: 11, opacity: 0.85 }}>erledigt</div>
+            <div style={{ fontSize: 13, opacity: 0.85 }}>erledigt</div>
           </div>
         </div>
 
@@ -194,7 +194,7 @@ export default function App() {
         </div>
       </div>
 
-      <div style={{ textAlign: "center", marginTop: 20, fontSize: 12, color: "#446677" }}>
+      <div style={{ textAlign: "center", marginTop: 20, fontSize: 13, color: "#446677" }}>
         Übungen antippen zum Abhaken ✓
       </div>
     </div>
